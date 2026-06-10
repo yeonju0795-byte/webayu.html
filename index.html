@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USER BENEDETTA ONLY - SIGN IN</title>
+    <style>
+        /* 🎨 CSS TEMA GELAP CYBER (HITAM, BIRU, HIJAU) */
+        body {
+            margin: 0;
+            padding: 0;
+            /* 🖤 HITAM: Background utama layar */
+            background-color: #0b0c10; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #ffffff;
+        }
+
+        /* 📦 KOTAK FORM LOGIN */
+        .login-box {
+            /* 🖤 HITAM KEABUAN: Background kotak biar kontras */
+            background-color: #12141c; 
+            /* 💙 BIRU NYALA: Border tipis mengelilingi kotak login */
+            border: 1px solid #007acc;
+            border-radius: 16px;
+            width: 360px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7), 0 0 20px rgba(0, 122, 204, 0.1);
+            text-align: center;
+        }
+
+        .login-box h2 {
+            /* 💙 BIRU CYBER: Warna judul SIGN IN */
+            color: #4fc3f7; 
+            margin-top: 0;
+            font-size: 2rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(79, 195, 247, 0.3);
+        }
+
+        .login-box p {
+            color: #a0aec0;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        /* 📥 CSS INPUT FIELD */
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 0.85rem;
+            color: #cbd5e0;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            background-color: #0b0c10;
+            /* 💙 BIRU TUA: Border default untuk inputan */
+            border: 1px solid #1f2833;
+            border-radius: 8px;
+            color: #ffffff;
+            font-size: 1rem;
+            box-sizing: border-box;
+            transition: all 0.3s;
+        }
+
+        /* Efek saat kolom input diklik */
+        .input-group input:focus {
+            outline: none;
+            /* 💚 HIJAU NEON: Menyala hijau pas lagi diketik */
+            border-color: #10b981;
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
+        }
+
+        /* 🔑 TOMBOL LOGIN MASUK */
+        .btn-login {
+            width: 100%;
+            /* 💙 GRADASI BIRU: Tombol diganti jadi gradasi biru gaming */
+            background: linear-gradient(135deg, #007acc, #1f2833); 
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: all 0.3s;
+            /* 💚 HIJAU NEON: Border bawah tombol biar ada aksen hijaunya */
+            border-bottom: 2px solid #10b981;
+        }
+
+        .btn-login:hover {
+            transform: translateY(-2px);
+            /* 💚 HIJAU NEON: Efek shadow pas tombol di-hover */
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        /* Pesan error jika salah password */
+        .error-message {
+            color: #ff4d4d;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>SIGN IN</h2>
+        <p>Silakan masuk untuk mengakses halaman beranda.</p>
+        
+        <form onsubmit="prosesLogin(event)">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Masukkan username" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Masukkan password" required>
+            </div>
+            
+            <button type="submit" class="btn-login">Masuk Sekarang</button>
+            <div class="error-message" id="pesanSatu">Username atau Password salah!</div>
+        </form>
+    </div>
+
+    <script>
+        function prosesLogin(event) {
+            event.preventDefault(); // Mencegah halaman refresh otomatis
+            
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            const errorBox = document.getElementById('pesanSatu');
+
+            // 🔑 ATURAN AKUN: username = BENEDDETTA, password = 9090
+            if (user === "Beneddetta" && pass === "9090") {
+                errorBox.style.display = "none";
+                // Alihkan paksa ke halaman beranda.html
+                window.location.href = "file.html"; 
+            } else {
+                // Tampilkan teks merah jika salah mengisi
+                errorBox.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>

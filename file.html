@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Dashboard Utama</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* 🖤 HITAM: Background utama dibikin hitam pekat misterius */
+            background-color: #0b0c10;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+        }
+
+        /* 🧭 ATAS: BAR NAVIGASI */
+        .navbar {
+            /* 💙 BIRU TUA: Background navbar */
+            background-color: #1f2833;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* 💙 BIRU METALIK: Garis pembatas bawah navbar */
+            border-bottom: 2px solid #332570;
+        }
+
+        .navbar .logo {
+            /* 💚 HIJAU NEON: Warna teks logo biar mencolok */
+            color: #10b981;
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px rgba(16, 185, 129, 0.3);
+        }
+
+        .btn-logout {
+            background-color: transparent;
+            border: 1px solid #ff4d4d;
+            color: #ff4d4d;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-logout:hover {
+            background-color: #ff4d4d;
+            color: #ffffff;
+            box-shadow: 0 0 10px rgba(255, 77, 77, 0.4);
+        }
+
+        /* 📦 TENGAH: WADAH UTAMA KONTEN */
+        .main-container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .welcome-card {
+            /* 🖤 HITAM KEABUAN: Warna kartu biar kontras sama background layar */
+            background-color: #12141c;
+            /* 💙 BIRU NYALA: Border tipis melingkari kartu */
+            border: 1px solid #007acc;
+            border-radius: 16px;
+            padding: 50px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        .welcome-card h1 {
+            /* 💙 BIRU MUDA CYBER: Warna judul utama */
+            color: #4fc3f7;
+            font-size: 2.5rem;
+            margin-top: 0;
+            text-shadow: 0 2px 10px rgba(79, 195, 247, 0.2);
+        }
+
+        .welcome-card p {
+            color: #cbd5e0;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Aksesori garis pemanis */
+        .garis-pemanis {
+            width: 80px;
+            height: 3px;
+            /* 💚 HIJAU: Garis pemanis di bawah judul */
+            background-color: #10b981;
+            margin: 20px auto;
+            border-radius: 2px;
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">USER BENEDETTA ONLY</div>
+        <button class="btn-logout" onclick="logout()">Keluar</button>
+    </div>
+
+    <div class="main-container">
+        <div class="welcome-card">
+            <h1>Selamat Datang, Tifosi ✨</h1>
+            <div class="garis-pemanis"></div>
+            <p>Welcome to user Benedetta, hero favorit gua di game MLBB atau yang disebut Mobile Legends: Bang Bang. Jujur, pengalaman hamba main MLBB terus menjadi user Benedetta sangat mantap prikitiw, cihuy hero favorit gua banget!</p>
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk menendang user kembali ke halaman login
+        function logout() {
+            if (confirm("Apakah anda yakin ingin keluar dari sistem?")) {
+                window.location.href = "index.html";
+            }
+        }
+    </script>
+
+</body>
+</html>
